@@ -1,31 +1,31 @@
-# 地脉试炼
+# Leyline Trials
 
-## 开启
+## Starting
 
-默认需要完成“解放末地”和“凋零山庄”两个进度。前者要求击败末影龙，后者要求召唤凋灵。条件不足时会显示“地脉拒绝了你。证明自己后再来吧。”
+By default, complete “A Land of Mystery” and “We Will Be Reunited” first. The first requires defeating the Ender Dragon; the second requires summoning the Wither. Peaceful difficulty cannot start trials.
 
-右键刷怪笼即可开启。默认不要求启动物品；整合包可以配置进度要求、启动物品和自然生成规则。和平难度下无法开启试炼。
+Right-click a spawner to start. No activation item is required by default; modpacks can configure this.
 
-## 战斗
+## Combat
 
-试炼持续 90 秒，共两波。每波默认有 50% 概率为普通波、50% 概率为精英波。
+A trial lasts 90 seconds and has two waves. Each wave has a default 50% chance to be normal or elite.
 
-| 波次 | 默认敌人 |
+| Wave | Default enemies |
 | --- | --- |
-| 普通波 | 卫道士、猪灵蛮兵、小僵尸、蜘蛛骑士、女巫 |
-| 精英波 | 骷髅骑乘劫掠兽 |
+| Normal | Vindicator, Piglin Brute, Baby Zombie, Spider Jockey, Witch |
+| Elite | Skeleton riding a Ravager |
 
-怪物默认不掉落战利品和经验，拥有防火及摔落伤害保护，并获得 90 秒发光。参加者死亡会使试炼失败。
+Trial mobs normally drop no loot or experience, receive Glowing for 90 seconds, and have fire and fall-damage protection. A participant's death fails the trial.
 
-怪物的原生生命值、近战攻击和移动速度会根据世界难度乘倍率：简单为 1/1/1，普通为 1.25/1.25/1.05，困难为 1.5/1.5/1.1。普通波与精英波可以分别配置；装备、附魔和骑乘关系仍然生效。
+Difficulty multipliers for native health, melee attack, and movement speed are Easy 1/1/1, Normal 1.25/1.25/1.05, and Hard 1.5/1.5/1.1.
 
-## 领取奖励
+## Rewards
 
-成功后有 20 秒领奖时间，每名参加者可以领取一次。
+Success opens a 20-second claim window. Each participant may claim once.
 
-| 方式 | 默认费用 | 奖励数量 |
+| Method | Cost | Reward |
 | --- | --- | --- |
-| 普通领奖 | 160 点经验值 | 2～3 件圣遗物 |
-| 浓缩树脂领奖 | 1 个浓缩树脂 | 4 或 6 件圣遗物 |
+| Normal | 160 experience points | 2–3 artifacts |
+| Condensed Resin | 1 Condensed Resin | 4 or 6 artifacts |
 
-奖励会逐件从刷怪笼弹出，需要主动拾取。默认每件奖励有 50% 概率为五星、50% 概率为四星，品质和词条在生成时确定。
+Rewards eject one at a time. Rarity and stats are generated when created.

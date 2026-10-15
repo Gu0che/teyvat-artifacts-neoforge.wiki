@@ -1,24 +1,18 @@
-# 炼金合成台
+# Alchemy Synthesis Table
 
-## 合成配方
+## Recipe
 
-| 任意圣遗物 | 任意圣遗物 | 任意圣遗物 |
+| Any artifact | Any artifact | Any artifact |
 | --- | --- | --- |
-| 晶核 | 箱子 | 晶核 |
-| 铁块 | 铁块 | 铁块 |
+| Crystal Core | Chest | Crystal Core |
+| Iron Block | Iron Block | Iron Block |
 
-上排圣遗物不要求同名、同品质或同部位。
+The artifacts do not need to share a name, rarity, or slot.
 
-## 使用方法
+The table has 27 input slots and 3 output slots for Unction, Essence, and Elixir. Insert artifacts and click **Alchemy** to process all eligible pieces and upgrade lower-tier materials whenever possible.
 
-炼金合成台有 27 个输入格和 3 个输出格，分别输出油膏、精华和之霜。放入圣遗物后点击“炼金”，会批量处理所有可分解部件，并尽量将低级材料合成为高级材料。
+One-star and uninitialized artifacts are not consumed. Stats and enhancement levels do not increase the yield. Mine the block with a pickaxe.
 
-- 只接受本模组圣遗物。
-- 一星和未确定品质的圣遗物不会被消耗。
-- 输出空间不足时，无法处理的输入会保留。
-- 词条和强化次数不增加产量，也不返还投入。
-- 使用镐采集，内部物品会正常掉出。
+## Automation
 
-## 自动化
-
-持续红石信号会让方块自动工作，默认每秒处理一批；没有红石时仍可手动点击“炼金”。上方或侧面输入圣遗物，底部导出祝圣材料，支持原版漏斗和标准物品接口。
+A continuous Redstone signal runs one batch per second by default. Without a signal, the Alchemy button still works. Insert artifacts from the top or sides and extract materials from the bottom. Vanilla hoppers and compatible item-transfer devices are supported.

@@ -1,28 +1,26 @@
-# 材料与强化
+# Materials and Enhancement
 
-## 三种祝圣材料
+Hold an artifact in the off hand and the material in the main hand.
 
-操作时副手持有圣遗物，主手持有材料：
-
-| 材料 | 操作 | 用途 |
+| Material | Action | Use |
 | --- | --- | --- |
-| 祝圣之霜 | 右键 | 刷新主词条类型 |
-| 祝圣精华 | 右键 | 强化一次主词条，并强化一个副词条 |
-| 祝圣油膏 | 潜行右键 | 重抽全部副词条并重置强化状态 |
+| Sanctifying Elixir | Right-click | Reroll the main-stat type |
+| Sanctifying Essence | Right-click | Enhance the main stat and one substat |
+| Sanctifying Unction | Sneak right-click | Reroll all substats and reset enhancement |
 
-强化次数上限等于圣遗物星级，五星最多强化五次。之霜保留已有强化次数；油膏会让主词条回到初始值。之霜和精华支持背包中的光标右键操作，油膏只支持主副手潜行右键。
+An artifact can be enhanced as many times as its rarity. A five-star artifact can be enhanced five times. Unction resets the main stat to its initial value.
 
-## 材料来源
+## Obtaining Materials
 
-| 输入 | 输出 |
+| Input | Output |
 | --- | --- |
-| 二星圣遗物 | 1 个祝圣油膏 |
-| 三星圣遗物 | 2 个祝圣油膏 |
-| 四星圣遗物 | 1 个祝圣精华 |
-| 五星圣遗物 | 2 个祝圣精华 |
-| 4 个祝圣油膏 | 1 个祝圣精华 |
-| 4 个祝圣精华 | 1 个祝圣之霜 |
-| 1 个祝圣精华 | 4 个祝圣油膏 |
-| 1 个祝圣之霜 | 4 个祝圣精华 |
+| Two-star artifact | 1 Unction |
+| Three-star artifact | 2 Unction |
+| Four-star artifact | 1 Essence |
+| Five-star artifact | 2 Essence |
+| 4 Unction | 1 Essence |
+| 4 Essence | 1 Elixir |
+| 1 Essence | 4 Unction |
+| 1 Elixir | 4 Essence |
 
-一星圣遗物不能分解。三个同名、同品质且支持升星的部件可以合成为高一星部件，并重新抽取词条。
+One-star artifacts cannot be dismantled. Three identical, same-rarity pieces can be upgraded when the set supports it; the result receives freshly rolled stats.

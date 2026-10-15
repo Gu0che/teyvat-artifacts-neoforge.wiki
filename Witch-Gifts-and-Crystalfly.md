@@ -1,21 +1,17 @@
-# 魔女的赠礼与晶蝶
+# Witch Gifts and Crystalfly
 
-## 魔女饰品
+Witch accessories use a dedicated **Witch's Gift** slot.
 
-魔女饰品使用独立的“魔女的赠礼”栏位，不占用五个圣遗物部位。
+## Witch Gifts
 
-### 魔女的谕示匣
+**Witch's Revelation Case:** obtained when first entering the Nether and receiving the relevant advancement. It provides Max Health +2, Movement Speed +5%, Attack Damage +1, and Armor +2 by default.
 
-首次进入下界并取得对应进度时获得，优先装备到空闲的魔女栏位。默认提供最大生命值 +2、移动速度 +5%、攻击伤害 +1 和护甲 +2。
+**The Little Witch's Dictionary:** found the first time each player opens an End City chest whose loot has not been generated. It grants bonuses based on accumulated visible advancements; ordinary advancements and goals count once, while challenges count five times.
 
-### 小魔女辞典
+## Crystalfly
 
-每名玩家首次开启尚未生成战利品的末地城战利品箱时，可以在箱内发现它。佩戴后根据累计获得的可显示进度获得成长加成；普通进度和目标各计一份，挑战计五份。配方解锁进度不计入。
+Crystalfies have 2 health. Seven elemental types spawn in their associated biomes; Flower Forests can contain all types and mixed groups.
 
-## 晶蝶
+Killing one with a Silk Touch item, or while holding one in either hand, always drops one Crystal Core and is unaffected by Looting. Otherwise it drops nothing.
 
-晶蝶生命值为 2 点。七种元素晶蝶会在对应群系自然生成，繁花森林可以出现全部元素并形成混合群体。
-
-带精确采集附魔的物品击杀晶蝶，或击杀时主手、副手持有此类物品，固定掉落一个晶核，不受抢夺影响；否则没有掉落物。
-
-手持晶核对空气右键，消耗一个晶核和默认 320 点经验值，获得一个浓缩树脂。经验不足时不会成功转化。晶核费用始终是普通地脉领奖经验的两倍。
+Right-click air while holding a Crystal Core to consume one core and the default 320 experience points and create one Condensed Resin.

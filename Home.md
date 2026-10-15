@@ -1,25 +1,25 @@
-# 提瓦特饰品 · 玩家指南
+# Teyvat Artifacts · Player Guide
 
-> 本地 Wiki 草稿，尚未发布。适用于 0.2.30，Minecraft 1.21.1 NeoForge 与 1.20.1 Forge。
+> Applies to version 0.2.30, Minecraft 1.21.1 NeoForge and 1.20.1 Forge.
 
-探索世界，收集圣遗物，搭配套装，再用祝圣材料打造适合自己的装备。
+Explore the world, collect artifacts, complete set bonuses, and improve your equipment with Sanctifying materials.
 
-## 快速开始
+## Getting Started
 
-1. 首次进入世界，获得初学者花和羽。
-2. 探索战利品箱，收集前期圣遗物。
-3. 分解多余圣遗物，获得祝圣材料。
-4. 完成“凋零山庄”和“解放末地”两个进度。
-5. 寻找地脉结构，完成试炼并领取副本奖励。
-6. 调整主副词条并强化装备。
+1. Enter a world and receive the Initiate Flower and Plume.
+2. Explore loot chests for early artifacts.
+3. Dismantle unwanted artifacts into Sanctifying materials.
+4. Complete the “A Land of Mystery” and “We Will Be Reunited” advancements.
+5. Find a Leyline Spawner and complete its trial.
+6. Reroll and enhance your main and substats.
 
-## 玩家指南
+## Guides
 
-- [圣遗物与套装](Artifacts)
-- [地脉试炼](Leyline-Trials)
-- [材料与强化](Materials)
-- [炼金合成台](Alchemy-Table)
-- [魔女的赠礼与晶蝶](Witch-Gifts-and-Crystalfly)
-- [常见问题](FAQ)
+- [Artifacts and Sets](Artifacts)
+- [Leyline Trials](Leyline-Trials)
+- [Materials and Enhancement](Materials)
+- [Alchemy Synthesis Table](Alchemy-Table)
+- [Witch Gifts and Crystalfly](Witch-Gifts-and-Crystalfly)
+- [FAQ](FAQ)
 
-本 Wiki 介绍默认配置。整合包或服务器可能修改套装数值、词条池、地脉生成、开启条件和费用，请以实际游戏设置为准。
+This Wiki describes the default configuration. Modpacks and servers may change values and requirements.

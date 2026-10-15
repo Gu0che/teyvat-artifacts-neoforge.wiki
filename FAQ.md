@@ -1,24 +1,22 @@
-# 常见问题
+# FAQ
 
-**为什么右键地脉显示被拒绝？**  
-检查“凋零山庄”和“解放末地”两个准入进度。整合包还可能要求启动物品，具体以配置为准。
+**Why does the Leyline Spawner reject me?**  
+Complete the two required advancements. A modpack may also require an activation item; check its configuration.
 
-**为什么没有领到奖励？**  
-必须在成功后的 20 秒内领取，且属于本次参加者。准备 160 点经验或手持浓缩树脂，奖励弹出后还要拾取。
+**Why did I not receive rewards?**  
+Claim within 20 seconds as a participant. Have 160 experience points or hold Condensed Resin, then pick up the ejected rewards.
 
-**为什么花和羽不能用之霜刷新？**  
-默认各只有一种主词条，没有可更换的类型。自定义主词条池后可能改变。
+**Why can't I reroll the Flower or Plume?**  
+By default, each has only one main-stat type.
 
-**为什么副词条还没强化就显示（+1）？**  
-初始抽取可能重复，重复词条会合并显示，不占用手动强化次数。
+**Why does a substat show (+1) before enhancement?**  
+The initial roll can draw the same substat more than once. Duplicate rolls are merged.
 
-**为什么副词条刷新后主词条变低？**  
-油膏会重置强化状态，因此主词条回到该品质的初始值。
+**Why did my main stat become lower after a substat reroll?**  
+Unction resets the enhancement state, so the main stat returns to its initial value.
 
-**如何获取圣遗物强化材料？**  
-二星及以上圣遗物可以分解为油膏或精华，也可以用炼金合成台批量分解。四个低级材料可以合成一个高级材料，高级材料也能按相同比例逆向分解。一星圣遗物不能分解。
+**How do I obtain enhancement materials?**  
+Dismantle two-star or higher artifacts or use the Alchemy Synthesis Table. Four lower-tier materials combine into one higher-tier material, and can also be dismantled back at the same ratio. One-star artifacts cannot be dismantled.
 
-祝圣精华用于强化，祝圣油膏用于刷新副词条，祝圣之霜用于刷新主词条。
-
-**不装铁魔法还能玩吗？**  
-可以。铁魔法不是必需前置，相关法力属性只有安装后才会生效。
+**Can I play without Iron's Spells 'n Spellbooks?**  
+Yes. It is not required; related mana attributes only work when installed.

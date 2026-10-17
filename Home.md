@@ -24,6 +24,6 @@ Explore the world, collect artifacts, complete set bonuses, and improve your equ
 
 ## 中文
 
-- [中文玩家指南](Home-zh)
+- [中文玩家指南](中文玩家指南)
 
 This Wiki describes the default configuration. Modpacks and servers may change values and requirements.
